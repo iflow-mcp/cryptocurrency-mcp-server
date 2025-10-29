@@ -1,5 +1,5 @@
 [project]
-name = "desk3-service"
+name = "iflow-mcp_desk3-service"
 version = "0.1.0"
 description = "Desk3 MCP Server"
 readme = "README.md"
@@ -23,3 +23,6 @@ build-backend = "hatchling.build"
 
 [project.scripts]
 desk3_service = "desk3_service:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/desk3_service"]
